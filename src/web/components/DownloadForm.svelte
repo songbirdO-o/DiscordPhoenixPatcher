@@ -189,13 +189,13 @@
     </div>
     <DetailsCard title="APK signing" status={usingLocalKey ? "Local key" : "Shared key"}>
         <p>
-            <strong>Shared key (default).</strong> Updates work across browsers, even after you clear site data. It's less
-            secure because anyone can use the shared key to sign an APK that Android could accept as an update.
+            <strong>Shared key (default).</strong> Updates work across browsers, even after you clear site data. It's
+            less secure because anyone can use the shared key to sign an APK that Android could accept as an update.
         </p>
         <p id="local-key-warning">
-            <strong>Local key.</strong> Your browser creates and saves a key just for you. Android refuses updates signed
-            with a different key. If you switch keys or lose your local key by clearing this site's data, you'll need to uninstall
-            and reinstall the app.
+            <strong>Local key.</strong> Your browser creates and saves a key just for you. Android refuses updates
+            signed with a different key. If you switch keys or lose your local key by clearing this site's data, you'll
+            need to uninstall and reinstall the app.
         </p>
         {#if !usingLocalKey}
             <button
